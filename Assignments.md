@@ -6,7 +6,7 @@ Welcome to the choreographic-interventions-s18 wiki!
    * Duet 2 is between 1 dancer + a coded drawing.
 
 ## Post links here:
-   * Please upload videos of your 2 duets along with any sketches, drawings to your blog post.
+   * Please upload videos of your 2 duets along with any sketches, drawings to your blog.
    * Group 1: List first names | Link to blog post
    * Group 2: List first names | Link to blog post
    * Group 3: List first names | Link to blog post
