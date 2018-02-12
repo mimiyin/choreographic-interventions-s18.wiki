@@ -10,6 +10,6 @@ Welcome to the choreographic-interventions-s18 wiki!
    * Group 1: Diana, Ingrid, Shawn, Annalise | https://yamingxu.wordpress.com/2018/02/12/choreographic-interventions/
    * Group 2: Carley, Djassi, Yiyao, Roland | [blog-post](http://ouiouioui.space/itp/2018/2/13/choreographic-interventions-pathways-duets)
    * Group 3: Brandon,Meicheng,Henrikke,Raziman| brandonkader.com/choreographic-interventions
-   * Group 4: List first names | Link to blog post
+   * Group 4: Chaery, Chian, Yasmin, Ilana | [code link] (http://alpha.editor.p5js.org/full/HkoX6hnUz) | blog post will be updated soon :)
    * Group 5: List first names | Link to blog post
    * Group 6: List first names | Link to blog post
