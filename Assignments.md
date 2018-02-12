@@ -7,7 +7,7 @@ Welcome to the choreographic-interventions-s18 wiki!
 
 ## Post links here:
    * Please upload videos of your 2 duets along with any sketches, drawings to your blog.
-   * Group 1: List first names | Link to blog post
+   * Group 1: Diana, Ingrid, Shawn, Annalise | https://yamingxu.wordpress.com/2018/02/12/choreographic-interventions/
    * Group 2: List first names | Link to blog post
    * Group 3: List first names | Link to blog post
    * Group 4: List first names | Link to blog post
