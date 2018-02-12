@@ -9,7 +9,7 @@ Welcome to the choreographic-interventions-s18 wiki!
    * Please upload videos of your 2 duets along with any sketches, drawings to your blog.
    * Group 1: Diana, Ingrid, Shawn, Annalise | https://yamingxu.wordpress.com/2018/02/12/choreographic-interventions/
    * Group 2: Carley, Djassi, Yiyao, Roland | [blog-post](http://ouiouioui.space/itp/2018/2/13/choreographic-interventions-pathways-duets)
-   * Group 3: List first names | Link to blog post
+   * Group 3: Brandon,Meicheng,Henrikke,Raziman| brandonkader.com/choreographic-interventions
    * Group 4: List first names | Link to blog post
    * Group 5: List first names | Link to blog post
    * Group 6: List first names | Link to blog post
