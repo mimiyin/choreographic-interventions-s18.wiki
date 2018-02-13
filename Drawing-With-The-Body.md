@@ -17,7 +17,7 @@
    * Allow the rest of your body to move in response to the left hand. Check each other and tell each other when the response feels natural and when it feels forced.
 
 ## With the Kinect
-   1. With the HANDLEFT joint in the 2nd Mode (Mode 1) of the sketch, try drawing the letter h.
+   1. With HANDLEFT in the 2nd Mode (Mode 1 in the code) of the sketch, try drawing the letter h.
    1. Change the mode to the 3rd Mode (Mode 2).
    1. Repeat steps 1 and 2 with SHOULDERRIGHT, HIPLEFT, and a 3rd joint of your choosing.
       * Allow the rest of your body to move in response to each joint. Check each other and tell each other when the response feels natural and when it feels forced.
