@@ -1,4 +1,5 @@
 ## Book an hour of time in Studio 1 with a Kinect2 Camera + PC laptop + Mac laptop.
+   * [Calendar](https://calendar.google.com/calendar?cid=bnl1LmVkdV9oOHRnbGFjdmpuYWo4NnZ0NWZkaGU0OGI3OEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 
 ## Run **Kinect Skeleton - Draw Lines - 4 modes**: [Code](http://alpha.editor.p5js.org/move.mimi/sketches/ByQxNn8NG) | [Fullscreen](http://alpha.editor.p5js.org/full/ByQxNn8NG)
    * **Remember you need to match the IP address in the sketch with the Kinectron app on the PC laptop.** This means you will need to duplicate the example into your on p5 web editor account so you can save the change to run the example in fullscreen mode.
