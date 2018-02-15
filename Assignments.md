@@ -9,5 +9,5 @@
    * Group 2: Carley, Djassi, Yiyao, Roland | [blog-post](http://ouiouioui.space/itp/2018/2/13/choreographic-interventions-pathways-duets) [duet2](http://alpha.editor.p5js.org/full/HJhaPCnLM)
    * Group 3: Brandon,Meicheng,Henrikke,Raziman| [Post](brandonkader.com/choreographic-interventions)
    * Group 4: Chaery, Chian, Yasmin, Ilana | [post](http://www.bonder.tech/2018/02/14/dance-code-pathways/) 
-   * Group 5: List first names | Link to blog post
+   * Group 5: Nini, Brandon, Yifan, Chengchao| [Post](http://www.chengchao.tech/2018/02/13/choreographic-interventions-pathways-duets/)
    * Group 6: List first names | Link to blog post
