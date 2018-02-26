@@ -7,7 +7,7 @@
    * Please upload videos of your 2 duets along with any sketches, drawings to your blog.
    * Group 1: Diana, Ingrid, Shawn, Annalise | [Post](https://yamingxu.wordpress.com/2018/02/12/choreographic-interventions/)
    * Group 2: Carley, Djassi, Yiyao, Roland | [post](http://ouiouioui.space/itp/2018/2/13/choreographic-interventions-pathways-duets)
-   * Group 3: Brandon,Meicheng,Henrikke,Raziman| [Post](brandonkader.com/choreographic-interventions)
+   * Group 3: Brandon,Meicheng,Henrikke,Raziman| [Post](https://www.brandonkader.com/choreographic-interventions)
    * Group 4: Chaery, Chian, Yasmin, Ilana | [post](http://www.bonder.tech/2018/02/14/dance-code-pathways/) 
    * Group 5: Nini, Brandon, Yifan, Chengchao| [Post](http://www.chengchao.tech/2018/02/13/choreographic-interventions-pathways-duets/)
    * Group 6: List first names | Link to blog post
