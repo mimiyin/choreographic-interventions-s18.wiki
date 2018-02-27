@@ -10,4 +10,4 @@
    * Group 3: Brandon,Meicheng,Henrikke,Raziman| [Post](https://www.brandonkader.com/choreographic-interventions)
    * Group 4: Chaery, Chian, Yasmin, Ilana | [post](http://www.bonder.tech/2018/02/14/dance-code-pathways/) 
    * Group 5: Nini, Brandon, Yifan, Chengchao| [Post](http://www.chengchao.tech/2018/02/13/choreographic-interventions-pathways-duets/)
-   * Group 6: List first names | Link to blog post
+   * Group 6: Effy, Mary, Esther, Sara | [Post](https://effyfan.com/2018/01/29/choreographic-interventions/)
