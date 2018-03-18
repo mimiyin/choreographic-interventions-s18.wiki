@@ -1,3 +1,15 @@
+# The Body Studies
+   * Create a virtual mirror that reorganizes or changes the substance of the body.
+   * Upload your PC code to [this Google Drive folder](https://drive.google.com/drive/folders/1sTWTSPlAl6Jx_PVP9za5Lr-XKNHsUxiN?usp=sharing)
+
+## Post links here:
+   * Group 1: Names + Link to code
+   * Group 2: Names + Link to code
+   * Group 3: Names + Link to code
+   * Group 4: Names + Link to code
+   * Group 5: Names + Link to code
+   * Group 6: Names + Link to code
+
 # Pathways Studies
    * Create 2, 1 minute duets between 1 dancer + 1 drawing.
    * Duet 1 is between 1 dancer + 1 live drawer.
