@@ -1,3 +1,11 @@
+# Final Presentations
+   * Group 1: Mary, Brandon, Ingrid, Diana
+   * Group 2: Ilana, Chaery, Djassi, Roland
+   * Group 3: Meicheng, Yasmin, Shawn, Carley
+   * Group 4: Esther, Effy, Yifan
+   * Group 5: Brandon, Henrikke, Sarah, Chian
+   * Group 6: Chao, Nini, Yiyao, Razi
+
 # The Body Studies
    * Create a virtual mirror that reorganizes or changes the substance of the body.
    * Upload your PC code to [this Google Drive folder](https://drive.google.com/drive/folders/1sTWTSPlAl6Jx_PVP9za5Lr-XKNHsUxiN?usp=sharing)
