@@ -2,7 +2,7 @@
    * Group 1: Mary, Brandon, Ingrid, Diana
    * Group 2: Ilana, Chaery, Djassi, Roland
    * Group 3: Meicheng, Yasmin, Shawn, Carley
-   * Group 4: Esther, Effy, Yifan
+   * Group 4: Esther, Effy, Yifan - https://www.youtube.com/watch?v=umsVG1_5m34&t=9s
    * Group 5: Brandon, Henrikke, Sarah, Chian
    * Group 6: Chao, Nini, Yiyao, Razi
 
