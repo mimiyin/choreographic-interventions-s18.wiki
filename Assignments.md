@@ -3,7 +3,7 @@
    * Group 2: Ilana, Chaery, Djassi, Roland - https://vimeo.com/268391952
    * Group 3: Meicheng, Yasmin, Shawn, Carley - https://www.youtube.com/watch?v=lnf06aYR9xE&feature=youtu.be
    * Group 4: Esther, Effy, Yifan - https://www.youtube.com/watch?v=umsVG1_5m34&t=9s
-   * Group 5: Brandon, Henrikke, Sarah, Chian
+   * Group 5: Brandon, Henrikke, Sarah, Chian - https://youtu.be/u0PHSVAw_bg
    * Group 6: Chao, Nini, Yiyao, Razi - https://drive.google.com/file/d/14IatMIh5nJOz4tRdxj7FEVUSS3mVT21E/view?usp=sharing
 
 # The Body Studies
