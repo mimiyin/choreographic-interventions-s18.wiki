@@ -1,5 +1,5 @@
 # Final Presentations
-   * Group 1: Mary, Brandon, Ingrid, Diana
+   * Group 1: Mary, Brandon, Ingrid, Diana - https://drive.google.com/file/d/1QNG_GkhMw4BaYMnPJJEmKKUMVpGPTe5G/view?usp=sharing
    * Group 2: Ilana, Chaery, Djassi, Roland - https://vimeo.com/268391952
    * Group 3: Meicheng, Yasmin, Shawn, Carley - https://www.youtube.com/watch?v=lnf06aYR9xE&feature=youtu.be
    * Group 4: Esther, Effy, Yifan - https://effyfan.com/2018/04/30/shape-of-time-choreographic-invervention/
